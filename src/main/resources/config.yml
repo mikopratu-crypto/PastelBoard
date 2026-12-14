@@ -1,0 +1,12 @@
+# สีแบบ MiniMessage ตัวแปร: <player> <money> <clan> <online> <ping>
+title: "<gradient:#ffb7ce:#c3b1ff><bold>✿ เซิร์ฟของเรา ✿</bold></gradient>"
+lines:            # สูงสุด 15 บรรทัด
+  - "<#e8d8ff>· · · · · · · · · ·"
+  - "<#ffb7ce>♥ <white><player>"
+  - ""
+  - "<#fff1a8>✦ เงิน <white><money>"
+  - "<#b5ead7>⚔ แคลน <white><clan>"
+  - ""
+  - "<#c7ceea>☁ ออนไลน์ <white><online>"
+  - "<#ffdac1>⚡ ปิง <white><ping> ms"
+  - "<#e8d8ff>· · · · · · · · · · "

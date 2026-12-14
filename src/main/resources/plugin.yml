@@ -1,0 +1,10 @@
+name: PastelBoard
+version: '1.0.0'
+main: me.server.board.PastelBoard
+api-version: '26.3'
+softdepend: [AdvancedShop, Clan]
+commands:
+  sb: { description: เปิดปิดสกอร์บอร์ด, usage: "/sb [on|off]" }
+  sbreload: { permission: pastelboard.admin }
+permissions:
+  pastelboard.admin: { default: op }
